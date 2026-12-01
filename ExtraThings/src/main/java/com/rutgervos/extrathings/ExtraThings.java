@@ -10,6 +10,7 @@ import com.rutgervos.extrathings.enchantment.ModEnchantmentEffects;
 import com.rutgervos.extrathings.item.ModCreativeModTabs;
 import com.rutgervos.extrathings.item.ModItems;
 import com.rutgervos.extrathings.loot.ModLootModifiers;
+import com.rutgervos.extrathings.network.ModMessages;
 import com.rutgervos.extrathings.potion.ModPotions;
 import com.rutgervos.extrathings.recipe.ModRecipes;
 import com.rutgervos.extrathings.screen.ModMenuTypes;
@@ -138,6 +139,9 @@ public class ExtraThings
          event.enqueueWork(() -> {
             ((FlowerPotBlock) Blocks.FLOWER_POT).addPlant(ModBlocks.BLUE_POPPY.getId(), ModBlocks.POTTED_BLUE_POPPY);
         });
+        event.enqueueWork(() -> {
+        ModMessages.register();
+    });
     }
 
     // Add the example block item to the building blocks tab

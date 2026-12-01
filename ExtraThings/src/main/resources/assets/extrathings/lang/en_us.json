@@ -17,9 +17,11 @@
     "tooltip.extrathings.potion_mixer.tooltip": "Mixed potions for combined Effects. if one is splash. The result can be thrown.",
     "tooltip.extrathings.potion_pouch": "A specialized leather pouch for storing potions",
     "tooltip.extrathings.potion_pouch.shift_hint": "Hold [Shift] for details...",
-    "tooltip.extrathings.potion_pouch.secret": "Psst... it fits way more than just potions.",
+    "tooltip.extrathings.potion_pouch.secret": "Psst... it fits way more than just potions. Pressing [V] drink the first potion in the pouch.",
     "screen.extrathings.potion_pouch": "Potion Pouch",
     "item.extrathings.potion_pouch": "Potion Pouch",
+    "key.categories.extrathings": "Extra Things",
+    "key.extrathings.drink_potion_pouch": "Quick Drink Potion from Pouch",
 
     "item.extrathings.butter": "Butter",
 
