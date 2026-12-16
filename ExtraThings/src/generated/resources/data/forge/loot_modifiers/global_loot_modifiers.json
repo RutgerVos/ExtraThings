@@ -1,8 +1,15 @@
 {
   "entries": [
+    "extrathings:decool14_armor_trim_smithing_template_from_desert_temple",
     "extrathings:strawberry_seeds_from_grass",
+    "extrathings:heart_container_from_wither",
+    "extrathings:ore_detector_from_jungle_temple",
+    "extrathings:decool14_armor_trim_smithing_template_from_jungle_temple",
+    "extrathings:corrosive_powder_from_zombie",
     "extrathings:butter_from_cow",
-    "extrathings:ore_detector_from_jungle_temples"
+    "extrathings:recall_stone_from_warden",
+    "extrathings:extra_fuel_from_wither_skeleton",
+    "extrathings:portable_ender_chest_from_end_city"
   ],
   "replace": false
 }

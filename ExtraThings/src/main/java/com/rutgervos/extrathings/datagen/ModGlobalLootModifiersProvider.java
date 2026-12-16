@@ -29,9 +29,27 @@ public class ModGlobalLootModifiersProvider extends GlobalLootModifierProvider {
                 add("strawberry_seeds_from_grass", new AddItemModifier(new LootItemCondition[] {
                     new LootTableIdCondition.Builder(ResourceLocation.parse("blocks/short_grass")).build(), 
                     LootItemRandomChanceCondition.randomChance(0.65f).build()}, ModItems.STRAWBERRY_SEEDS.get()));
+        add("corrosive_powder_from_zombie", new AddItemModifier(new LootItemCondition[] {
+                new LootTableIdCondition.Builder(ResourceLocation.parse("entities/zombie")).build(), 
+                LootItemRandomChanceCondition.randomChance(0.85f).build()}, ModItems.CORROSIVE_POWDER.get()));
+        add("heart_container_from_wither", new AddItemModifier(new LootItemCondition[] {
+                new LootTableIdCondition.Builder(ResourceLocation.parse("entities/wither")).build(), 
+                LootItemRandomChanceCondition.randomChance(1.0f).build()}, ModItems.HEART_CONTAINER.get()));
+        add("extra_fuel_from_wither_skeleton", new AddItemModifier(new LootItemCondition[] {
+                new LootTableIdCondition.Builder(ResourceLocation.parse("entities/wither_skeleton")).build(), 
+                LootItemRandomChanceCondition.randomChance(0.20f).build()}, ModItems.EXTRA_FUEL.get()));
+        add("recall_stone_from_warden", new AddItemModifier(new LootItemCondition[] {
+                new LootTableIdCondition.Builder(ResourceLocation.parse("entities/warden")).build(), 
+                LootItemRandomChanceCondition.randomChance(0.80f).build()}, ModItems.RECALL_STONE.get()));
 
-                add("ore_detector_from_jungle_temples", new AddItemModifier(new LootItemCondition[] {
+                add("ore_detector_from_jungle_temple", new AddItemModifier(new LootItemCondition[] {
                     new LootTableIdCondition.Builder(ResourceLocation.parse("chests/jungle_temple")).build() }, ModItems.ORE_DETECTOR.get()));
+                add("decool14_armor_trim_smithing_template_from_jungle_temple", new AddItemModifier(new LootItemCondition[] {
+                    new LootTableIdCondition.Builder(ResourceLocation.parse("chests/jungle_temple")).build() }, ModItems.DECOOL14_SMITHING_TEMPLATE.get()));
+                add("decool14_armor_trim_smithing_template_from_desert_temple", new AddItemModifier(new LootItemCondition[] {
+                    new LootTableIdCondition.Builder(ResourceLocation.parse("chests/desert_temple")).build() }, ModItems.DECOOL14_SMITHING_TEMPLATE.get()));
+                add("portable_ender_chest_from_end_city", new AddItemModifier(new LootItemCondition[] {
+                    new LootTableIdCondition.Builder(ResourceLocation.parse("chests/end_city")).build() }, ModItems.PORTABLE_ENDER_CHEST.get()));
     
     }
 

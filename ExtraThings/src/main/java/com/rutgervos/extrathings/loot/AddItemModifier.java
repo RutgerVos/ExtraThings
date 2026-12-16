@@ -45,6 +45,7 @@ public class AddItemModifier extends LootModifier{
                 return generatedLoot;
             }
     }
+    generatedLoot.add(new ItemStack(this.item));
     return generatedLoot;
 }  
 
